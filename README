@@ -1,0 +1,25 @@
+# Product Management API
+
+## Description
+A Spring Boot-based REST API for managing products. The application supports CRUD operations
+for products and includes role-based access control for `USER` and `ADMIN` roles
+
+## Features
+- **CRUD Operations**: Create, Read, Update, and Delete products.
+- **Role-Based Access Control**:
+  - `USER` role can view products.
+  - `ADMIN` role can create, update, and delete products.
+
+- **Exception Handling**: Custom exception handling for product not found and other errors.
+
+- **Validation**: Input validation for product creation and updates.
+
+## Technologies Used
+
+- **Spring Boot**: For building the REST API.
+- **Spring Security**: For securing the API with role-based access control.
+- **Spring Data JPA**: For database interactions.
+- **H2 Database**: In-memory database for development and testing.
+- **Lombok**: For reducing boilerplate code.
+- **JUnit & Mockito**: For unit testing.
+- **Maven**: For project management and dependency management.
